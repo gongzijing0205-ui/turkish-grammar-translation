@@ -90,6 +90,14 @@ body.no-dict tr-word{cursor:text}
 @media screen and (max-width:520px){#lookup{gap:5px;font-size:13px}nav{gap:2.1vw;padding-inline:3vw}nav button,nav a{white-space:nowrap}nav .spacer{display:none}#prev{margin-left:auto}}
 @media screen and (max-width:370px){#lookup:before{display:none}#lookup,nav,#mode,#num{font-size:12px}nav{gap:1.65vw}}
 @media print{#wordcard{display:none!important}tr-word.picked{background:none;box-shadow:none;color:inherit}}
+@media screen and (max-aspect-ratio:11/10), screen and (max-width:690px){
+ .cover{padding:34px 6vw calc(84px + env(safe-area-inset-bottom))}
+ .cover h1{font-size:min(8.7vw,65px);margin:12px 0 42px;white-space:normal}
+ .coverlink small{white-space:nowrap;margin-left:.65em}
+ .coverline{letter-spacing:.065em;font-size:clamp(12px,3.8vw,16px)}
+ .parts h2 i{margin-right:.72em}
+ .index .jump{overflow-wrap:anywhere}
+}
 </style>
 <noscript><style>body,main{height:auto;overflow:visible;position:static;width:100%}article{display:block;position:relative;padding:30px 5vw}nav,#progress{display:none}article+article{border-top:2px solid #91b19e}</style></noscript></head>
 <body>
